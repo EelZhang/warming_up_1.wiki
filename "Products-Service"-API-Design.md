@@ -19,6 +19,7 @@
 
 (a) Create API
    1. Create A Product
+      curl -X POST http://127.0.0.1:9000/v1/products -H "Content-type: application/json" -d "{\"title\":\"book6\"}"
 
 (b) Search API
    1. Get Product List
