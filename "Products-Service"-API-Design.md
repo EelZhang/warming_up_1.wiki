@@ -1,3 +1,17 @@
+### Product Entity
+
+  | Name | Type | Description | 
+  |:----:|:----:|:-----------:|
+  | id | Long | Product id. Primary key. |
+  | title | String | Product title. <= 100 characters. | 
+  | description | String | Product description. <= 500 characters. |
+  | price | Integer | Product price in Japanese Yen. |
+  | img_path | String | Path of a product image. |
+
+  * img_path for user_input: path in the folder "products/informal/";
+  * img_path for dg_storage: path in the folder "products/formal/".
+---
+
 ### RESTful APIs Overview: 
 (a) Create API
    * Create A Product
@@ -12,19 +26,6 @@
 (d) Delete API
    * Delete A Product 
 
----
-### Product Entity
-
-  | Name | Type | Description | 
-  |:----:|:----:|:-----------:|:--------------------:|
-  | id | Long | Product id. Primary key. |
-  | title | String | Product title. <= 100 characters. | 
-  | description | String | Product description. <= 500 characters. |
-  | price | Integer | Product price in Japanese Yen. |
-  | img_path | String | Path of a product image. |
-
-  img_path for user_input: path in the folder "products/informal/";
-  img_path for dg_storage: path in the folder "products/formal/".
 ---
 
 ### (a) Create API
