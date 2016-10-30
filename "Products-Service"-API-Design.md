@@ -10,6 +10,17 @@
   | img_path | String | Path of a product image. |  
 
 
+
+  | Name | Type | Description |  
+  |:----:|:----:|:-----------:|  
+  | id | Long | 商品データのid。auto_incrementで自動生成。 |  
+  | image | File | 商品データの画像。 |  
+  | title | String | 商品データの名前。最大100文字。必須。 |  
+  | description | String | 商品データの説明文。最大500文字。 |  
+  | price | Integer | 商品データの価格 |  
+
+
+
   img_path for user_input: path in the folder "products/informal/";  
   img_path for dg_storage: path in the folder "products/formal/".  
 
