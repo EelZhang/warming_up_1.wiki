@@ -2,7 +2,7 @@
 ## Product Entity
 
 ---
-* Product Entity
+* 
 
   | Name | Type | Description |  
   |:----:|:----:|:-----------:|  
@@ -12,8 +12,6 @@
   | description | String | 商品データの説明文。最大500文字。 |  
   | price | Integer | 商品データの価格 |  
 
-
-id以外はNULLでもOK。すべて複数指定不可。
 
 ---
 
