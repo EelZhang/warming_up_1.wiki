@@ -76,6 +76,13 @@
 }
 ```
 
+* **Error Response:**
+
+  * **Code:** 404 NOT FOUND  
+
+  * **Content:** {"error":"java.lang.IllegalArgumentException: Conflict with id=6"}
+
+
 ### (b-1) Get Product List
 
 * **URL**
