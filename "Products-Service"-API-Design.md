@@ -16,23 +16,23 @@
 ## RESTful APIs Overview
 
 (a) Create API
-   * Create A Product
+   * 1. Create A Product
 
 (b) Search API
-   * Get Product List
-   * Get A Product
+   * 1. Get Product List
+   * 2. Get A Product
 
 (c) Update API
-   * Update A Product 
+   * 1. Update A Product 
 
 (d) Delete API
-   * Delete A Product 
+   * 1. Delete A Product 
 
 ---
 
-## (a) Create API
+## RESTful APIs Details
 
-### Create A Product
+### (a-1) Create A Product
 
 * **URL**
 
@@ -68,9 +68,7 @@
  }
 ```
 
-## (b) Search API
-
-### Get Product List
+### (b-1) Get Product List
 
 * **URL**
 
@@ -108,7 +106,7 @@
 ]
 ```
 
-### Get A Product
+### (b-2) Get A Product
 
 * **URL**
 
@@ -142,9 +140,9 @@
 
   * **Content:** { error : "id doesn't exist" }
 
-## (c) Update API 
 
-### Update A Product  
+
+### (c-1) Update A Product  
 
 * **URL**
 
@@ -189,9 +187,8 @@
 
   * **Content:** { error : "id doesn't exist" }
 
-## (d) Delete API
 
-### Delete A Product  
+### (d-1) Delete A Product  
 
 * **URL**
 
