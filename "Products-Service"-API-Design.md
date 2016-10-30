@@ -80,6 +80,8 @@
 
   * **Code:** 404 NOT FOUND  
 
+  * **Content type:** json; charset = utf-8
+
   * **Content:** {"error":"java.lang.IllegalArgumentException: Conflict with id=6"}
 
 
@@ -121,6 +123,7 @@
 ]
 ```
 
+
 ### (b-2) Get A Product
 
 * **URL**
@@ -153,8 +156,9 @@
 
   * **Code:** 404 NOT FOUND  
 
-  * **Content:** {"error":"java.lang.NullPointerException: Null content"}
+  * **Content type:** json; charset = utf-8
 
+  * **Content:** {"error":"java.lang.NullPointerException: Null content"}
 
 
 ### (c-1) Update A Product  
@@ -200,7 +204,9 @@
 
   * **Code:** 404 NOT FOUND  
 
-  * **Content:** { error : "id doesn't exist" }
+  * **Content type:** json; charset = utf-8
+
+  * **Content:** {"error":"java.lang.IllegalArgumentException: Not found for id=6"}
 
 
 ### (d-1) Delete A Product  
@@ -219,10 +225,13 @@
 
   * **Content type:** json; charset = utf-8
 
-  * **Content:** 
+  * **Content:** {"msg":"Delete id=6 finished"}
 
-```json
-{  
-   "msg" : "Delete id=6 finished"
-}
-```
+
+* **Error Response:**
+
+  * **Code:** 404 NOT FOUND  
+
+  * **Content type:** json; charset = utf-8
+
+  * **Content:** {"error":"java.lang.IllegalArgumentException: Not found for id=6"}
