@@ -1,4 +1,4 @@
-### Product Entity
+## Product Entity
 
   | Name | Type | Description | 
   |:----:|:----:|:-----------:|
@@ -13,7 +13,8 @@
 
 ---
 
-### RESTful APIs Overview: 
+## RESTful APIs Overview
+
 (a) Create API
    * Create A Product
 
@@ -29,9 +30,9 @@
 
 ---
 
-### (a) Create API
+## (a) Create API
 
-#### Create A Product
+### Create A Product
 
 * **URL**
 
@@ -67,9 +68,9 @@
  }
 ```
 
-### (b) Search API
+## (b) Search API
 
-#### Get Product List
+### Get Product List
 
 * **URL**
 
@@ -107,7 +108,7 @@
 ]
 ```
 
-#### Get A Product
+### Get A Product
 
 * **URL**
 
@@ -141,9 +142,9 @@
 
   * **Content:** { error : "id doesn't exist" }
 
-### (c) Update API 
+## (c) Update API 
 
-#### Update A Product  
+### Update A Product  
 
 * **URL**
 
@@ -188,9 +189,9 @@
 
   * **Content:** { error : "id doesn't exist" }
 
-### (d) Delete API
+## (d) Delete API
 
-#### Delete A Product  
+### Delete A Product  
 
 * **URL**
 
