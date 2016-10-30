@@ -16,17 +16,17 @@
 ## RESTful APIs Overview
 
 (a) Create API
-   * Item 1. Create A Product
+   1. Create A Product
 
 (b) Search API
-   * Item 1. Get Product List
-   * Item 2. Get A Product
+   1. Get Product List
+   2. Get A Product
 
 (c) Update API
-   * Item 1. Update A Product 
+   1. Update A Product 
 
 (d) Delete API
-   * Item 1. Delete A Product 
+   1. Delete A Product 
 
 ---
 
