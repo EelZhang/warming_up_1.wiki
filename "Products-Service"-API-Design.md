@@ -1,0 +1,213 @@
+### RESTful APIs Overview: 
+(a) Create API
+   * Create A Product
+
+(b) Search API
+   * Get Product List
+   * Get A Product
+
+(c) Update API
+   * Update A Product 
+
+(d) Delete API
+   * Delete A Product 
+
+---
+### Product Entity
+
+  | Name | Type | Description | 
+  |:----:|:----:|:-----------:|:--------------------:|
+  | id | Long | Product id. Primary key. |
+  | title | String | Product title. <= 100 characters. | 
+  | description | String | Product description. <= 500 characters. |
+  | price | Integer | Product price in Japanese Yen. |
+  | img_path | String | Path of a product image. |
+
+  img_path for user_input: path in the folder "products/informal/";
+  img_path for dg_storage: path in the folder "products/formal/".
+---
+
+### (a) Create API
+
+#### Create A Product
+
+* **URL**
+
+  /v1/products
+
+* **Method:**
+
+  `POST`
+  
+* **Request**
+
+```json
+{   
+   "title" : "book6"
+ }
+```
+
+* **Success Response:**
+
+  * **Code:** 200
+
+  * **Content type:** json; charset = utf-8
+
+  * **Content:** 
+
+```json
+{  
+   "id" : 6,     
+   "title" : "book6",   
+   "description" : "",  
+   "price" : "", 
+   "img_path" : "" 
+ }
+```
+
+### (b) Search API
+
+#### Get Product List
+
+* **URL**
+
+  /v1/products
+
+* **Method:**
+
+  `GET`
+  
+* **Success Response:**
+
+  * **Code:** 200
+
+  * **Content type:** json; charset = utf-8
+
+  * **Content:**
+
+```json
+[
+    {  
+        "id" : "1",     
+        "title" : "book1",   
+        "description" : "This is book1.",  
+        "price" : "1000",
+        "img_path" : "images/1.png"  
+    },
+    {  
+        "id" : "2",     
+        "title" : "book2",   
+        "description" : "This is book2.",  
+        "price" : "2000",
+        "img_path" : ""  
+    },
+   ︙
+]
+```
+
+#### Get A Product
+
+* **URL**
+
+  /v1/products/:id
+
+* **Method:**
+
+  `GET`
+  
+* **Success Response:**
+
+  * **Code:** 200
+
+  * **Content type:** json; charset = utf-8
+
+  * **Content:**
+
+```json
+{  
+   "id" : 6,     
+   "title" : "book6",   
+   "description" : "",  
+   "price" : "", 
+   "img_path" : "" 
+ }
+```
+
+* **Error Response:**
+
+  * **Code:** 404 NOT FOUND  
+
+  * **Content:** { error : "id doesn't exist" }
+
+### (c) Update API 
+
+#### Update A Product  
+
+* **URL**
+
+  /v1/products/:id
+
+* **Method:**
+
+  `PUT`
+  
+* **Request**
+
+```json
+{  
+   "id" : 6,     
+   "title" : "book6",   
+   "description" : "This is book6.",  
+   "price" : "1000", 
+   "img_path" : "images/6.png" 
+ }
+```
+* **Success Response:**
+
+  * **Code:** 200
+
+  * **Content type:** json; charset = utf-8
+
+  * **Content:** 
+
+```json
+{  
+   "id" : 6,     
+   "title" : "book6",   
+   "description" : "This is book6.",  
+   "price" : "1000", 
+   "img_path" : "images/6.png" 
+ }
+```
+
+* **Error Response:**
+
+  * **Code:** 404 NOT FOUND  
+
+  * **Content:** { error : "id doesn't exist" }
+
+### (d) Delete API
+
+#### Delete A Product  
+
+* **URL**
+
+  /v1/products/:id
+
+* **Method:**
+
+  `DELETE`
+  
+* **Success Response:**
+
+  * **Code:** 200
+
+  * **Content type:** json; charset = utf-8
+
+  * **Content:** 
+
+```json
+{  
+   "msg" : "Delete id=6 finished"
+}
+```
