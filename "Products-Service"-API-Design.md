@@ -3,7 +3,7 @@
 * 
 
   | Name | Type | Description |  
-  | :----: | :----: | :-----------: |  
+  | ------ | ------ | ------------- |  
   | id | Long | Product id. Primary key. |  
   | title | String | Product title. <= 100 characters. |  
   | description | String | Product description. <= 500 characters. |  
