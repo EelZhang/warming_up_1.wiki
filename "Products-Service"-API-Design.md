@@ -10,6 +10,7 @@
 
   * img_path for user_input: path in the folder "products/informal/";
   * img_path for dg_storage: path in the folder "products/formal/".
+
 ---
 
 ### RESTful APIs Overview: 
