@@ -71,7 +71,7 @@
    "id" : 6,     
    "title" : "book6",   
    "description" : "",  
-   "price" : "", 
+   "price" : null, 
    "img_path" : "" 
 }
 ```
@@ -137,9 +137,9 @@
    "id" : 6,     
    "title" : "book6",   
    "description" : "",  
-   "price" : "", 
+   "price" : null, 
    "img_path" : "" 
- }
+}
 ```
 
 * **Error Response:**
@@ -167,9 +167,9 @@
    "id" : 6,     
    "title" : "book6",   
    "description" : "This is book6.",  
-   "price" : "1000", 
+   "price" : 1000, 
    "img_path" : "images/6.png" 
- }
+}
 ```
 * **Success Response:**
 
@@ -184,9 +184,9 @@
    "id" : 6,     
    "title" : "book6",   
    "description" : "This is book6.",  
-   "price" : "1000", 
+   "price" : 1000, 
    "img_path" : "images/6.png" 
- }
+}
 ```
 
 * **Error Response:**
