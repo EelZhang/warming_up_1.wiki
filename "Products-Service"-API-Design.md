@@ -1,8 +1,6 @@
 
 ## Product Entity
-
----
- 
+* 
 
   | Name | Type | Description |  
   |:----:|:----:|:-----------:|  
