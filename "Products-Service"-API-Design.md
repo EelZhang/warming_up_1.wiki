@@ -146,7 +146,7 @@
 
   * **Code:** 404 NOT FOUND  
 
-  * **Content:** { error : "id doesn't exist" }
+  * **Content:** {"error":"java.lang.NullPointerException: Null content"}
 
 
 
