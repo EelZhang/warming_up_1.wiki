@@ -20,16 +20,21 @@
 (a) Create API
    1. Create A Product
       * curl -X POST http://127.0.0.1:9000/v1/products -H "Content-type: application/json" -d "{\"title\":\"book6\"}"
+      * curl -X POST http://127.0.0.1:9000/v1/products -H "Content-type: application/json" -d "{\"id\":6,\"title\":\"book6\"}"
 
 (b) Search API
    1. Get Product List
+      * curl http://127.0.0.1:9000/v1/products
    2. Get A Product
+      * curl -X GET http://127.0.0.1:9000/v1/products/6
 
 (c) Update API
-   1. Update A Product 
+   1. Update A Product
+      * curl -X PUT http://127.0.0.1:9000/v1/products/6 -H "Content-type: application/json" -d "{\"id\":6,\"title\":\"book6\",\"description\":\"This is book6.\",\"price\":1000,\"img_path\":\"images/6.png\"}"
 
 (d) Delete API
    1. Delete A Product 
+      * curl -X DELETE http://127.0.0.1:9000/v1/products/6
 
 ---
 
