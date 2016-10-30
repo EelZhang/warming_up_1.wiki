@@ -78,7 +78,7 @@
 
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND  
+  * **Code:** 400 Bad Request  
 
   * **Content type:** json; charset = utf-8
 
@@ -136,7 +136,7 @@
   
 * **Success Response:**
 
-  * **Code:** 200
+  * **Code:** 400 Bad Request 
 
   * **Content type:** json; charset = utf-8
 
@@ -154,7 +154,7 @@
 
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND  
+  * **Code:** 400 Bad Request  
 
   * **Content type:** json; charset = utf-8
 
@@ -202,7 +202,7 @@
 
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND  
+  * **Code:** 400 Bad Request  
 
   * **Content type:** json; charset = utf-8
 
@@ -230,7 +230,7 @@
 
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND  
+  * **Code:** 400 Bad Request   
 
   * **Content type:** json; charset = utf-8
 
