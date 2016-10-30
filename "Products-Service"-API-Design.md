@@ -60,7 +60,7 @@
 
 * **Success Response:**
 
-  * **Code:** 200
+  * **Code:** 200 OK
 
   * **Content type:** json; charset = utf-8
 
@@ -78,7 +78,7 @@
 
 * **Error Response:**
 
-  * **Code:** 400 Bad Request  
+  * **Code:** 400 BAD REQUEST 
 
   * **Content type:** json; charset = utf-8
 
@@ -97,7 +97,7 @@
   
 * **Success Response:**
 
-  * **Code:** 200
+  * **Code:** 200 OK
 
   * **Content type:** json; charset = utf-8
 
@@ -136,7 +136,7 @@
   
 * **Success Response:**
 
-  * **Code:** 400 Bad Request 
+  * **Code:** 200 OK
 
   * **Content type:** json; charset = utf-8
 
@@ -154,7 +154,7 @@
 
 * **Error Response:**
 
-  * **Code:** 400 Bad Request  
+  * **Code:** 400 BAD REQUEST   
 
   * **Content type:** json; charset = utf-8
 
@@ -184,7 +184,7 @@
 ```
 * **Success Response:**
 
-  * **Code:** 200
+  * **Code:** 200 OK
 
   * **Content type:** json; charset = utf-8
 
@@ -202,7 +202,7 @@
 
 * **Error Response:**
 
-  * **Code:** 400 Bad Request  
+  * **Code:** 400 BAD REQUEST  
 
   * **Content type:** json; charset = utf-8
 
@@ -221,7 +221,7 @@
   
 * **Success Response:**
 
-  * **Code:** 200
+  * **Code:** 200 OK
 
   * **Content type:** json; charset = utf-8
 
@@ -230,7 +230,7 @@
 
 * **Error Response:**
 
-  * **Code:** 400 Bad Request   
+  * **Code:** 400 BAD REQUEST    
 
   * **Content type:** json; charset = utf-8
 
