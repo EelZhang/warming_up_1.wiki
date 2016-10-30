@@ -55,7 +55,7 @@
 ```json
 {   
    "title" : "book6"
- }
+}
 ```
 
 * **Success Response:**
@@ -73,7 +73,7 @@
    "description" : "",  
    "price" : "", 
    "img_path" : "" 
- }
+}
 ```
 
 ### (b-1) Get Product List
@@ -97,17 +97,17 @@
 ```json
 [
     {  
-        "id" : "1",     
+        "id" : 1,     
         "title" : "book1",   
         "description" : "This is book1.",  
-        "price" : "1000",
+        "price" : 1000,
         "img_path" : "images/1.png"  
     },
     {  
-        "id" : "2",     
+        "id" : 2,     
         "title" : "book2",   
         "description" : "This is book2.",  
-        "price" : "2000",
+        "price" : 2000,
         "img_path" : ""  
     },
    ︙
