@@ -1,5 +1,5 @@
 ---
-* Data Params
+## Product Entity
 
   | Name | Type | Description |  
   |:----:|:----:|:-----------:|  
