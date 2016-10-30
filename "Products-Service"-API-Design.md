@@ -1,15 +1,5 @@
-## Product Entity
-
-
-  | Name | Type | Description |  
-  | :----: | :----: | :-----------: |  
-  | id | Long | Product id. Primary key. |  
-  | title | String | Product title. <= 100 characters. |  
-  | description | String | Product description. <= 500 characters. |  
-  | price | Integer | Product price in Japanese Yen. |  
-  | img_path | String | Path of a product image. |  
-
-
+---
+* Data Params
 
   | Name | Type | Description |  
   |:----:|:----:|:-----------:|  
@@ -20,6 +10,21 @@
   | price | Integer | 商品データの価格 |  
 
 
+id以外はNULLでもOK。すべて複数指定不可。
+
+---
+
+
+## Product Entity
+
+
+  | Name | Type | Description |  
+  | :----: | :----: | :-----------: |  
+  | id | Long | Product id. Primary key. |  
+  | title | String | Product title. <= 100 characters. |  
+  | description | String | Product description. <= 500 characters. |  
+  | price | Integer | Product price in Japanese Yen. |  
+  | img_path | String | Path of a product image. |  
 
   img_path for user_input: path in the folder "products/informal/";  
   img_path for dg_storage: path in the folder "products/formal/".  
