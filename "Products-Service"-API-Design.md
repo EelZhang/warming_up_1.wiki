@@ -8,8 +8,8 @@
   | price | Integer | Product price in Japanese Yen. |  
   | img_path | String | Path of a product image. |  
 
-  * img_path for user_input: path in the folder "products/informal/";
-  * img_path for dg_storage: path in the folder "products/formal/".
+  img_path for user_input: path in the folder "products/informal/";  
+  img_path for dg_storage: path in the folder "products/formal/".  
 
 ---
 
