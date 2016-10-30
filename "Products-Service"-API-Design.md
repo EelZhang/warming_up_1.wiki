@@ -1,4 +1,6 @@
 
+## Product Entity
+
 ---
 * Product Entity
 
@@ -14,9 +16,6 @@
 id以外はNULLでもOK。すべて複数指定不可。
 
 ---
-
-
-## Product Entity
 
 
   | Name | Type | Description |  
